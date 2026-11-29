@@ -98,3 +98,5 @@ button{font:inherit;color:inherit;cursor:pointer}
 .soundbtn{position:fixed;right:14px;bottom:150px;z-index:60;width:52px;height:52px;border-radius:50%;border:1px solid #ffffff33;background:#000000aa;backdrop-filter:blur(8px);color:#fff;font-size:24px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px #0008}
 .soundbtn:not(.on){animation:sbpulse 1.6s ease-in-out infinite}
 @keyframes sbpulse{0%,100%{box-shadow:0 0 0 0 #c6ff3d66}50%{box-shadow:0 0 0 10px #c6ff3d00}}
+
+.soundbtn{top:104px;bottom:auto;width:44px;height:44px;font-size:20px}
